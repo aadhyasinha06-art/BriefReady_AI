@@ -1,0 +1,156 @@
+/* ══════════════════════════════════════════════════════════════
+ * BRIEFREADY — PROJECT REBIRTH DESIGN TOKENS
+ * Aesthetic: Obsidian Precision (Dark) / Architectural Ivory (Light)
+ * Hairline structural grids · crisp geometry · disciplined telemetry
+ * ══════════════════════════════════════════════════════════════ */
+
+:root,
+[data-theme='dark'] {
+  /* BriefReady 2.0 Dark AI Command Center */
+  --bg-void: #060912;
+  --bg-canvas: #090d18;
+  --bg-sidebar: #0d1322;
+  --bg-surface: #141c2e;
+  --bg-elevated: #192338;
+  --bg-hover: #1f2b44;
+  --bg-input: #0b101d;
+  --bg-paper: #101727;
+  --bg-glass: rgba(13, 19, 34, 0.88);
+
+  /* Crisp High-Contrast Ink */
+  --text-primary: #f8fafc;
+  --text-secondary: #a8b3c7;
+  --text-muted: #6f7d97;
+  --text-inverse: #090d18;
+
+  /* Subtle Precision Borders */
+  --border-subtle: rgba(148, 163, 184, 0.12);
+  --border-default: rgba(148, 163, 184, 0.2);
+  --border-strong: rgba(139, 92, 246, 0.55);
+
+  /* BriefReady 2.0 Accents (Primary Violet, Secondary Cyan) */
+  --accent-primary: #8b5cf6;
+  --accent-primary-soft: rgba(139, 92, 246, 0.14);
+  --accent-primary-border: rgba(139, 92, 246, 0.42);
+  --accent-cyan: #22d3ee;
+  --accent-cyan-soft: rgba(34, 211, 238, 0.12);
+  --accent-cyan-border: rgba(34, 211, 238, 0.36);
+  --accent-violet: #8b5cf6;
+  --accent-violet-soft: rgba(139, 92, 246, 0.14);
+
+  /* Semantic Telemetry */
+  --status-confirmed: #22d3ee;
+  --status-confirmed-bg: rgba(34, 211, 238, 0.11);
+  --status-confirmed-border: rgba(34, 211, 238, 0.34);
+
+  --status-success: #22c55e;
+  --status-success-bg: rgba(34, 197, 94, 0.12);
+  --status-success-border: rgba(34, 197, 94, 0.35);
+
+  --status-unclear: #f59e0b;
+  --status-unclear-bg: rgba(245, 158, 11, 0.12);
+  --status-unclear-border: rgba(245, 158, 11, 0.36);
+
+  --status-missing: #ef4444;
+  --status-missing-bg: rgba(239, 68, 68, 0.12);
+  --status-missing-border: rgba(239, 68, 68, 0.36);
+
+  /* Modern SaaS Geometry */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-xl: 14px;
+  --radius-pill: 999px;
+
+  /* Depth & Glow */
+  --shadow-sm: 0 1px 3px rgba(2, 6, 23, 0.45);
+  --shadow-md: 0 12px 32px rgba(2, 6, 23, 0.55);
+  --shadow-lg: 0 24px 64px rgba(2, 6, 23, 0.72);
+  --shadow-focus: 0 0 0 2px rgba(139, 92, 246, 0.42);
+
+  /* Typography */
+  --font-display: 'Orbitron', 'Space Grotesk', sans-serif;
+  --font-sans: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Layout */
+  --rail-width: 248px;
+  --rail-collapsed: 66px;
+  --header-height: 54px;
+  --base-font-size: 16px;
+  --heading-scale: 1;
+  --content-pad-y: 26px;
+  --section-gap: 20px;
+  --content-max-width: 1460px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-std: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --dur-fast: 140ms;
+  --dur-med: 240ms;
+}
+
+[data-theme='light'] {
+  /* Architectural Ivory Gallery Surfaces */
+  --bg-void: #e6e3dc;
+  --bg-canvas: #f4f2ec;
+  --bg-surface: #fbfaf6;
+  --bg-elevated: #ffffff;
+  --bg-hover: #ece9e1;
+  --bg-input: #f8f7f3;
+  --bg-paper: #ffffff;
+  --bg-glass: rgba(244, 242, 236, 0.9);
+
+  /* Carbon Ink */
+  --text-primary: #0e1116;
+  --text-secondary: #3f4754;
+  --text-muted: #6c7380;
+  --text-inverse: #ffffff;
+
+  /* Hairlines */
+  --border-subtle: rgba(14, 17, 22, 0.09);
+  --border-default: rgba(14, 17, 22, 0.16);
+  --border-strong: rgba(2, 132, 199, 0.5);
+
+  --accent-cyan: #0284c7;
+  --accent-cyan-soft: rgba(2, 132, 199, 0.08);
+  --accent-cyan-border: rgba(2, 132, 199, 0.32);
+  --accent-violet: #6d4aff;
+  --accent-violet-soft: rgba(109, 74, 255, 0.09);
+
+  --status-confirmed: #0284c7;
+  --status-confirmed-bg: rgba(2, 132, 199, 0.08);
+  --status-confirmed-border: rgba(2, 132, 199, 0.28);
+
+  --status-success: #047857;
+  --status-success-bg: rgba(4, 120, 87, 0.08);
+  --status-success-border: rgba(4, 120, 87, 0.28);
+
+  --status-unclear: #b45309;
+  --status-unclear-bg: rgba(180, 83, 9, 0.09);
+  --status-unclear-border: rgba(180, 83, 9, 0.28);
+
+  --status-missing: #be123c;
+  --status-missing-bg: rgba(190, 18, 60, 0.08);
+  --status-missing-border: rgba(190, 18, 60, 0.28);
+
+  --shadow-sm: 0 1px 3px rgba(14, 17, 22, 0.05);
+  --shadow-md: 0 10px 28px rgba(14, 17, 22, 0.08);
+  --shadow-lg: 0 20px 56px rgba(14, 17, 22, 0.12);
+  --shadow-focus: 0 0 0 2px rgba(2, 132, 199, 0.32);
+}
+
+[data-contrast='high'] {
+  --border-subtle: rgba(255, 255, 255, 0.24);
+  --border-default: rgba(255, 255, 255, 0.42);
+  --text-secondary: #d7dee8;
+  --text-muted: #a2afbe;
+}
+
+[data-theme='light'][data-contrast='high'] {
+  --border-subtle: rgba(14, 17, 22, 0.24);
+  --border-default: rgba(14, 17, 22, 0.42);
+  --text-secondary: #1e242e;
+  --text-muted: #4b5563;
+}

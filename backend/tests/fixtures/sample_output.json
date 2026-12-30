@@ -1,0 +1,21 @@
+{
+  "project_overview": {
+    "project_type": "E-commerce website",
+    "project_description": "An e-commerce website for a clothing brand with user accounts, guest checkout, a product catalogue, and an admin dashboard.",
+    "main_objective": "Create an e-commerce website for a clothing brand that allows customers to purchase products with or without an account."
+  },
+  "extracted_details": {
+    "features": [
+      "Customer account creation and login",
+      "Guest checkout (purchase products without creating an account)",
+      "Product catalogue",
+      "Admin dashboard"
+    ],
+    "pages": [],
+    "timeline": "2 weeks (with a preference for 1 month later)",
+    "budget": "",
+    "technologies": [],
+    "responsibilities": [],
+    "dependencies": []
+  }
+}
